@@ -1,4 +1,4 @@
-# Bac Libre Calculator 🇲🇦
+# Bac Libre Calculator
 
 A desktop app that estimates the Moroccan Baccalauréat grade for independent candidates (bac libre), built with Python and Flet.
 
@@ -55,4 +55,4 @@ This is an unofficial tool. Check the coefficients and rules against official so
 
 ## Credits
 
-Made by Yasser, with code written with the help of Claude, an AI assistant by Anthropic.
+Made by Yasser, with code written with the help of Claude and designed by Gemini.
