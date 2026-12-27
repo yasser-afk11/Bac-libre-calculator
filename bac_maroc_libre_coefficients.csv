@@ -1,0 +1,45 @@
+Filiere,Exam_Type,Subject,Coefficient,Duration,Notes
+PC,Regional,Langue Arabe,2,2h,
+PC,Regional,Langue Francaise (Langue Etrangere 1),4,2h,
+PC,Regional,Education Islamique,2,1h30,
+PC,Regional,Histoire-Geographie,2,2h,
+PC,Regional,Traduction,2,1h30,Specific to Bac Libre scientific streams
+PC,Regional,Education Physique et Sportive (EPS),1,,Mandatory unless medically exempted
+PC,National,Mathematiques,7,3h,
+PC,National,Physique-Chimie,7,3h,
+PC,National,Sciences de la Vie et de la Terre (SVT),5,3h,
+PC,National,Philosophie,2,2h,
+PC,National,Langue Etrangere 2 (Anglais/Espagnol/Allemand/Italien),2,2h,
+SVT,Regional,Langue Arabe,2,2h,
+SVT,Regional,Langue Francaise (Langue Etrangere 1),4,2h,
+SVT,Regional,Education Islamique,2,1h30,
+SVT,Regional,Histoire-Geographie,2,2h,
+SVT,Regional,Traduction,2,1h30,Specific to Bac Libre scientific streams
+SVT,Regional,Education Physique et Sportive (EPS),1,,Mandatory unless medically exempted
+SVT,National,Mathematiques,7,3h,
+SVT,National,Sciences de la Vie et de la Terre (SVT),7,3h,
+SVT,National,Physique-Chimie,5,3h,
+SVT,National,Philosophie,2,2h,
+SVT,National,Langue Etrangere 2 (Anglais/Espagnol/Allemand/Italien),2,2h,
+SMA,Regional,Langue Arabe,2,2h,
+SMA,Regional,Langue Francaise (Langue Etrangere 1),4,2h,
+SMA,Regional,Education Islamique,2,1h30,
+SMA,Regional,Histoire-Geographie,2,2h,
+SMA,Regional,Traduction,2,1h30,Specific to Bac Libre scientific streams
+SMA,Regional,Education Physique et Sportive (EPS),1,,Mandatory unless medically exempted
+SMA,National,Mathematiques,9,4h,
+SMA,National,Physique-Chimie,7,4h,
+SMA,National,Sciences de la Vie et de la Terre (SVT),3,2h,
+SMA,National,Philosophie,2,2h,
+SMA,National,Langue Etrangere 2 (Anglais/Espagnol/Allemand/Italien),2,2h,
+SMB,Regional,Langue Arabe,2,2h,
+SMB,Regional,Langue Francaise (Langue Etrangere 1),4,2h,
+SMB,Regional,Education Islamique,2,1h30,
+SMB,Regional,Histoire-Geographie,2,2h,
+SMB,Regional,Traduction,2,1h30,Specific to Bac Libre scientific streams
+SMB,Regional,Education Physique et Sportive (EPS),1,,Mandatory unless medically exempted
+SMB,National,Mathematiques,9,4h,
+SMB,National,Physique-Chimie,7,4h,
+SMB,National,Sciences de l'Ingenieur,3,3h,
+SMB,National,Philosophie,2,2h,
+SMB,National,Langue Etrangere 2 (Anglais/Espagnol/Allemand/Italien),2,2h,
