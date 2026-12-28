@@ -1,0 +1,24 @@
+name: Build Linux app
+on: workflow_dispatch
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: "3.29.2"
+      - run: sudo apt-get update && sudo apt-get install -y clang cmake ninja-build pkg-config libgtk-3-dev
+      - run: pip install flet==0.28.3 flet-cli==0.28.3
+      - run: flet build linux --project BacLibre
+      - run: tar -czf BacLibre-linux.tar.gz -C build/linux .
+      - uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v1.0
+          files: BacLibre-linux.tar.gz
