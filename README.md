@@ -1,14 +1,22 @@
-# Bac Libre Calculator
+# Bac Libre Calculator 🇲🇦
 
-A desktop app that estimates the Moroccan Baccalauréat grade for independent candidates (bac libre), built with Python and Flet.
+A Windows and Linux app that estimates the Moroccan Baccalauréat grade for independent candidates (bac libre), built with Python and Flet.
 
 ## Download
 
-| Desktop (Windows) | Phone (Android) |
-|---|---|
-| [![Download for Windows](https://img.shields.io/badge/Download-Windows-0078D6?style=for-the-badge)](https://github.com/yasser-afk11/Bac-libre-calculator/releases/latest/download/BacLibre.exe) | ![Android coming soon](https://img.shields.io/badge/Android-Coming_soon-9E9E9E?style=for-the-badge) |
+[![Download for Windows](https://img.shields.io/badge/Download-Windows-0078D6?style=for-the-badge)](https://github.com/yasser-afk11/Bac-libre-calculator/releases/latest/download/BacLibre.exe)
+[![Download for Linux](https://img.shields.io/badge/Download-Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)](https://github.com/yasser-afk11/Bac-libre-calculator/releases/latest/download/BacLibre-linux.tar.gz)
+![Android coming soon](https://img.shields.io/badge/Android-Coming_soon-9E9E9E?style=for-the-badge)
 
 **Windows:** download `BacLibre.exe` and double-click it. If Windows shows a warning, it is because the app is not signed.
+
+**Linux (64-bit):** download `BacLibre-linux.tar.gz`, then run:
+
+```bash
+mkdir BacLibre
+tar -xzf BacLibre-linux.tar.gz -C BacLibre
+./BacLibre/BacLibre
+```
 
 ## Features
 
@@ -55,4 +63,4 @@ This is an unofficial tool. Check the coefficients and rules against official so
 
 ## Credits
 
-Made by Yasser, with code written with the help of Claude and designed by Gemini.
+Made by Yasser, with code written with the help of Claude, an AI assistant by Anthropic.
